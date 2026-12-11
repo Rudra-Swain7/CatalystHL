@@ -1,7 +1,7 @@
 # CatalystHL - Hyprland Dotfiles
 
 Dheeman loves Reemaaaaaaaa 
-                             ~ written by Rupam
+                        ~ written by Rupam Lodu
 
 ## Installation
 
