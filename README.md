@@ -1,6 +1,6 @@
 # CatalystHL - Hyprland Dotfiles
 
-This repository contains my personal dotfiles and setup scripts for a Hyprland environment on Arch Linux.
+Dheeman loves Reemaaaaaaaa
 
 ## Installation
 
